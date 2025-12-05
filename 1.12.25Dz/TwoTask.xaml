@@ -1,0 +1,19 @@
+﻿<Window x:Class="_1._12._25Dz.TwoTask"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_1._12._25Dz"
+        mc:Ignorable="d"
+        Title="Задание-2" Height="450" Width="800">
+    <Grid>
+        <StackPanel Margin="10">
+            <Button Name="btnConnect" Content="Подключиться" Margin="0,5" Click="BtnConnect_Click"/>
+            <Button Name="btnReadConfig" Content="Прочитать конфигурацию" Margin="0,5" Click="BtnReadConfig_Click"/>
+            <Button Name="btnWriteConfig" Content="Записать конфигурацию" Margin="0,5" Click="BtnWriteConfig_Click"/>
+            <TextBox Name="txtConfig" Margin="0,10" Height="100" TextWrapping="Wrap"/>
+            <TextBlock Name="txtLog" Margin="0,10" Height="80" TextWrapping="Wrap"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
